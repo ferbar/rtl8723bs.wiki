@@ -15,3 +15,6 @@ Scan completed in 0.000276 seconds
 An usb wifi takes 1.2 seconds to complete the scan.
 
 
+
+https://github.com/jwrdegoede/rtl8723bs/commit/3dba47f12f8f3faadde8263a8ebbac673c6db87d
+
